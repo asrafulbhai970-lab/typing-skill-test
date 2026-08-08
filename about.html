@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — TypeRush</title>
+  <meta name="description" content="Learn more about TypeRush, a free typing speed test website." />
+  <link rel="icon" href="icons/favicon.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="logo-dot"></span>
+        TypeRush
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="test.html">Typing Test</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="about-wrap">
+      <div class="container">
+        <h1>About TypeRush</h1>
+        <p>
+          TypeRush is a simple, free, and open-source typing speed test built
+          with plain HTML, CSS, and JavaScript — no frameworks, no backend,
+          no sign-up required. Just open it and start typing.
+        </p>
+        <p>
+          Your results (words per minute, accuracy, and errors) are calculated
+          in real time as you type. When you're done, you can save your score
+          to a local leaderboard stored right in your browser.
+        </p>
+
+        <ul class="about-list">
+          <li><strong>Difficulty levels:</strong> Easy, medium, and hard paragraphs of varying complexity.</li>
+          <li><strong>Custom durations:</strong> 15, 30, 60, or 120 second tests.</li>
+          <li><strong>Live stats:</strong> WPM, accuracy, and error tracking while you type.</li>
+          <li><strong>Local leaderboard:</strong> Scores are saved in your browser's local storage.</li>
+          <li><strong>No dependencies:</strong> Pure HTML/CSS/JS — easy to host on GitHub Pages.</li>
+        </ul>
+
+        <p>
+          Built for anyone who wants to practice typing, track improvement
+          over time, or just see how fast they can go. Contributions and
+          suggestions are welcome on GitHub.
+        </p>
+
+        <div class="ad-slot">Ad Space</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; <span id="year"></span> TypeRush. Built with HTML, CSS &amp; JavaScript.
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/ads.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

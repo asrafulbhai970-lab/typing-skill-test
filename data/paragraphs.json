@@ -1,0 +1,181 @@
+[
+  {
+    "id": 1,
+    "difficulty": "easy",
+    "text": "Practice typing every day to improve your speed and accuracy."
+  },
+  {
+    "id": 2,
+    "difficulty": "easy",
+    "text": "The sun is shining and the birds are singing in the park."
+  },
+  {
+    "id": 3,
+    "difficulty": "easy",
+    "text": "She likes to read books and drink tea in the evening."
+  },
+  {
+    "id": 4,
+    "difficulty": "easy",
+    "text": "My favorite color is blue and I enjoy playing football."
+  },
+  {
+    "id": 5,
+    "difficulty": "easy",
+    "text": "asraful alom is a good programmer and he is a good typist."
+  },
+  {
+    "id": 6,
+    "difficulty": "easy",
+    "text": "If you work hard and stay focused, you can achieve your goals."
+  },
+  {
+    "id": 7,
+    "difficulty": "easy",
+    "text": "The cat is sleeping on the couch and the dog is playing outside."
+  },
+  {
+    "id": 8,
+    "difficulty": "easy",
+    "text": "I enjoy listening to music and watching movies in my free time."
+  },
+  {
+    "id": 9,
+    "difficulty": "easy",
+    "text": "The weather is nice today, so let's go for a walk in the park."
+  },
+  {
+    "id": 10,
+    "difficulty": "easy",
+    "text": "Learning a new language can be challenging, but it is also rewarding."
+  },
+  {
+    "id": 11,
+    "difficulty": "easy",
+    "text": "Eating a balanced diet and exercising regularly can improve your health."
+  },
+  {
+    "id": 12,
+    "difficulty": "easy",
+    "text": "Spending time with friends and family can help reduce stress and improve your mood."
+  },
+  {
+    "id": 1,
+    "difficulty": "medium",
+    "text": "Traveling to new places helps you understand different cultures and people."
+  },
+  {
+    "id": 2,
+    "difficulty": "medium",
+    "text": "Programming requires patience, logical thinking, and a lot of practice."
+  },
+  {"id": 3,
+    "difficulty": "medium",
+    "text": "A good typist can write quickly without looking at the keyboard."
+  },
+  {
+    "id": 4,
+    "difficulty": "medium",
+    "text": "Traveling to new places helps you understand different cultures and people."
+  },
+  {
+    "id": 5,
+    "difficulty": "medium",
+    "text": "Programming requires patience, logical thinking, and a lot of practice."
+  },
+  {
+    "id": 6,
+    "difficulty": "medium",
+    "text": "A good typist can write quickly without looking at the keyboard."
+  },
+  {
+    "id": 7,
+    "difficulty": "medium",
+    "text": "Traveling to new places helps you understand different cultures and people."
+  },
+  {
+    "id": 8,
+    "difficulty": "medium",
+    "text": "Programming requires patience, logical thinking, and a lot of practice."
+  },
+  {
+    "id": 9,
+    "difficulty": "medium",
+    "text": "A good typist can write quickly without looking at the keyboard."
+  },
+  {
+    "id": 10,
+    "difficulty": "medium",
+    "text": "Traveling to new places helps you understand different cultures and people."
+  },
+  {
+    "id": 11,
+    "difficulty": "medium",
+    "text": "Programming requires patience, logical thinking, and a lot of practice."
+  },
+  {
+    "id": 12,
+    "difficulty": "medium",
+    "text": "A good typist can write quickly without looking at the keyboard."
+  },
+  {
+    "id": 1,
+    "difficulty": "hard",
+    "text": "Technology continues to evolve rapidly, creating new opportunities every year."
+  },
+  {
+    "id": 2,
+    "difficulty": "hard",
+    "text": "The intricate relationship between economics and psychology influences global markets significantly."
+  },
+  {
+    "id": 3,
+    "difficulty": "hard",
+    "text": "Quantum computing promises to revolutionize cryptography, chemistry, and artificial intelligence simultaneously."
+  },
+  {
+    "id": 4,
+    "difficulty": "hard",
+    "text": "Despite overwhelming evidence, misconceptions about scientific phenomena persist across many societies worldwide."
+  },
+  {
+    "id": 5,
+    "difficulty": "hard",
+    "text": "Technology continues to evolve rapidly, creating new opportunities every year."
+  },
+  {
+    "id": 6,
+    "difficulty": "hard",
+    "text": "The intricate relationship between economics and psychology influences global markets significantly."
+  },
+  {
+    "id": 7,
+    "difficulty": "hard",
+    "text": "Quantum computing promises to revolutionize cryptography, chemistry, and artificial intelligence simultaneously."
+  },
+  {
+    "id": 8,
+    "difficulty": "hard",
+    "text": "Despite overwhelming evidence, misconceptions about scientific phenomena persist across many societies worldwide."
+  },
+  {
+    "id": 9,
+    "difficulty": "hard",
+    "text": "Technology continues to evolve rapidly, creating new opportunities every year."
+  },
+  {
+    "id": 10,
+    "difficulty": "hard",
+    "text": "The intricate relationship between economics and psychology influences global markets significantly."
+  },
+  {
+    "id": 11,
+    "difficulty": "hard",
+    "text": "Quantum computing promises to revolutionize cryptography, chemistry, and artificial intelligence simultaneously."
+  },
+  {
+    "id": 12,
+    "difficulty": "hard",
+    "text": "Despite overwhelming evidence, misconceptions about scientific phenomena persist across many societies worldwide."
+  }
+]

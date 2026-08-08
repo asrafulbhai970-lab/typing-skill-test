@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leaderboard — TypeRush</title>
+  <meta name="description" content="See the top typing speed scores on TypeRush." />
+  <link rel="icon" href="icons/favicon.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="logo-dot"></span>
+        TypeRush
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="test.html">Typing Test</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="leaderboard-wrap">
+      <div class="container">
+        <h2 class="section-title">🏆 Top Scores</h2>
+
+        <div class="lb-toolbar">
+          <div class="control-group">
+            <label for="filter-difficulty">Filter</label>
+            <select id="filter-difficulty">
+              <option value="all">All Difficulties</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+          <button class="btn btn-danger" id="clear-leaderboard-btn">Clear Leaderboard</button>
+        </div>
+
+        <table class="leaderboard-table" id="leaderboard-table">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Name</th>
+              <th>WPM</th>
+              <th>Accuracy</th>
+              <th>Difficulty</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboard-body"></tbody>
+        </table>
+
+        <div class="empty-state" id="leaderboard-empty" style="display:none;">
+          <p>No scores yet. <a href="test.html">Take a typing test</a> to get on the board!</p>
+        </div>
+
+        <div class="ad-slot">Ad Space</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; <span id="year"></span> TypeRush. Built with HTML, CSS &amp; JavaScript.
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/ads.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/leaderboard.js"></script>
+</body>
+</html>
